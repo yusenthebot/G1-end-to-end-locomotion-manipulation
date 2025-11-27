@@ -20,7 +20,6 @@ The training uses PPO (Proximal Policy Optimization) with carefully designed rew
 - ✅ **Distance-Gated Rewards**: Dynamically enables/disables rewards based on proximity to target
 - ✅ **Contact-Based Success**: Requires actual physical touch, not just proximity
 - ✅ **Curriculum Learning**: Progressive difficulty increase through configurable parameters
-- ✅ **21 Iterative Improvements**: Documented evolution from v0 to v21
 
 ## Installation
 
