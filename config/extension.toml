@@ -1,0 +1,21 @@
+[package]
+# Note: Semantic Versioning is used: https://semver.org/
+version = "0.1.0"
+
+# Description
+title = "Isaac Lab Navigation and Manipulation Tasks"
+description = "Navigation and manipulation tasks for humanoid robots in Isaac Lab"
+authors = ["Your Name <your.email@example.com>"]
+
+# Keywords
+keywords = ["robotics", "rl", "navigation", "manipulation"]
+category = "Simulation"
+repository = ""
+
+# Preview image
+preview_image = ""
+icon = "data/icon.png"
+
+[dependencies]
+"isaaclab" = {}
+"robot_lab" = {}
